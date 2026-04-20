@@ -1,0 +1,100 @@
+{
+  "info": {
+    "name": "Warehouse API Demo",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Get All Products",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": { "raw": "http://localhost:8080/products", "protocol": "http", "host": ["localhost"], "port": "8080", "path": ["products"] }
+      }
+    },
+    {
+      "name": "Create Product",
+      "request": {
+        "method": "POST",
+        "header": [{"key": "Content-Type", "value": "application/json"}],
+        "body": { "mode": "raw", "raw": "{\n  \"name\": \"Widget\",\n  \"price\": 19.99,\n  \"stock\": 100\n}" },
+        "url": { "raw": "http://localhost:8080/products", "protocol": "http", "host": ["localhost"], "port": "8080", "path": ["products"] }
+      }
+    },
+    {
+      "name": "Sort Products by Price",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": { "raw": "http://localhost:8080/products/sorted?by=price", "protocol": "http", "host": ["localhost"], "port": "8080", "path": ["products", "sorted"], "query": [{"key": "by", "value": "price"}] }
+      }
+    },
+    {
+      "name": "Create Customer",
+      "request": {
+        "method": "POST",
+        "header": [{"key": "Content-Type", "value": "application/json"}],
+        "body": { "mode": "raw", "raw": "{\n  \"name\": \"Alice\",\n  \"email\": \"alice@example.com\"\n}" },
+        "url": { "raw": "http://localhost:8080/customers", "protocol": "http", "host": ["localhost"], "port": "8080", "path": ["customers"] }
+      }
+    },
+    {
+      "name": "Create Order",
+      "request": {
+        "method": "POST",
+        "header": [{"key": "Content-Type", "value": "application/json"}],
+        "body": { "mode": "raw", "raw": "{\n  \"orderDate\": \"2024-04-19\",\n  \"priorityLevel\": 5\n}" },
+        "url": { "raw": "http://localhost:8080/orders?customerId=1", "protocol": "http", "host": ["localhost"], "port": "8080", "path": ["orders"], "query": [{"key": "customerId", "value": "1"}] }
+      }
+    },
+    {
+      "name": "Get All Orders",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": { "raw": "http://localhost:8080/orders", "protocol": "http", "host": ["localhost"], "port": "8080", "path": ["orders"] }
+      }
+    },
+    {
+      "name": "Get All Customers",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": { "raw": "http://localhost:8080/customers", "protocol": "http", "host": ["localhost"], "port": "8080", "path": ["customers"] }
+      }
+    },
+    {
+      "name": "Get All Order Items (Grouped)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": { "raw": "http://localhost:8080/order-items", "protocol": "http", "host": ["localhost"], "port": "8080", "path": ["order-items"] }
+      }
+    },
+    {
+      "name": "Create Order Items (Batch)",
+      "request": {
+        "method": "POST",
+        "header": [{"key": "Content-Type", "value": "application/json"}],
+        "body": { "mode": "raw", "raw": "[\n  {\n    \"productId\": 1,\n    \"orderId\": 1,\n    \"quantity\": 2\n  },\n  {\n    \"productId\": 2,\n    \"orderId\": 1,\n    \"quantity\": 3\n  }\n]" },
+        "url": { "raw": "http://localhost:8080/order-items", "protocol": "http", "host": ["localhost"], "port": "8080", "path": ["order-items"] }
+      }
+    },
+    {
+      "name": "BST Inorder Traversal",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": { "raw": "http://localhost:8080/orders/priority/inorder", "protocol": "http", "host": ["localhost"], "port": "8080", "path": ["orders", "priority", "inorder"] }
+      }
+    },
+    {
+      "name": "Get Highest Priority Order",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": { "raw": "http://localhost:8080/orders/priority/highest", "protocol": "http", "host": ["localhost"], "port": "8080", "path": ["orders", "priority", "highest"] }
+      }
+    }
+  ]
+}
