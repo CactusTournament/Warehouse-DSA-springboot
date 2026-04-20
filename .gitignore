@@ -1,0 +1,45 @@
+# Java, Maven, and IDE ignores
+.gradle/
+build/
+build.gradle
+settings.gradle
+gradlew
+gradlew.bat
+/target/
+*.iml
+.idea/
+.vscode/
+*.log
+*.class
+.DS_Store
+Thumbs.db
+/test-output/
+.env
+*.tmp
+*.swp
+# OS/Editor
+~$*
+*.bak
+*.orig
+# Eclipse
+.classpath
+.project
+.settings/
+# NetBeans
+nbproject/
+# VSCode
+.history/
+# macOS
+.AppleDouble
+.LSOverride
+Icon?
+# Windows
+ehthumbs.db
+Desktop.ini
+# GitHub
+.github/
+.gitattributes
+.gitmodules
+# Misc
+*.sublime-workspace
+*.sublime-project
